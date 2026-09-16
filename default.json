@@ -17,30 +17,35 @@
     {
       "matchPackageNames": ["*"],
       "automerge": false,
-      "reviewers": ["@treetrum"]
+      "reviewers": ["@treetrum"],
+      "labels": ["automerge: disabled"]
     },
     {
       "matchUpdateTypes": ["patch"],
       "automerge": true,
-      "reviewers": []
+      "reviewers": [],
+      "labels": ["automerge: enabled"]
     },
     {
       "matchManagers": ["npm", "bun"],
       "matchUpdateTypes": ["minor"],
       "automerge": true,
-      "reviewers": []
+      "reviewers": [],
+      "labels": ["automerge: enabled"]
     },
     {
       "matchManagers": ["npm"],
       "matchDepTypes": ["packageManager"],
       "automerge": true,
-      "reviewers": []
+      "reviewers": [],
+      "labels": ["automerge: enabled"]
     },
     {
       "groupName": "oxc monorepo",
       "matchPackageNames": ["oxlint", "oxfmt", "oxlint-tsgo"],
       "automerge": true,
-      "reviewers": []
+      "reviewers": [],
+      "labels": ["automerge: enabled"]
     }
   ]
 }
