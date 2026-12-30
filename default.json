@@ -6,6 +6,7 @@
   "minimumReleaseAge": "1 day",
   "timezone": "Australia/Sydney",
   "rebaseWhen": "conflicted",
+  "osvVulnerabilityAlerts": true,
   "packageRules": [
     {
       "matchManagers": ["npm"],
@@ -39,12 +40,12 @@
       "reviewers": []
     },
     {
-      "description": "One weekly PR for npm/Bun minor and patch updates, to limit CI runs",
+      "description": "One nightly PR for npm/Bun minor and patch updates, to limit CI runs",
       "matchManagers": ["npm", "bun"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "npm minor and patch updates",
       "groupSlug": "npm-minor-patch",
-      "schedule": ["* 0-5 * * 1"]
+      "schedule": ["* 0-5 * * *"]
     },
     {
       "groupName": "oxc monorepo",
