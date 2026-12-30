@@ -4,6 +4,8 @@
   "semanticCommits": "enabled",
   "labels": [],
   "minimumReleaseAge": "1 day",
+  "rebaseWhen": "conflicted",
+  "osvVulnerabilityAlerts": true,
   "packageRules": [
     {
       "matchManagers": ["npm"],

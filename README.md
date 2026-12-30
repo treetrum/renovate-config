@@ -19,6 +19,8 @@ Renovate loads `default.json` from this repository automatically.
 
 - npm dependencies are pinned by default.
 - Updates have a one-day minimum release age. Docker updates without release timestamps are allowed through instead of remaining pending indefinitely.
+- Security fixes get their own PR straight away, ignoring the release age. They come from OSV (direct dependencies) and, where enabled on the repo, Dependabot alerts.
+- PRs are only rebased when they conflict, so automerged updates may not have been tested against the latest `main`.
 - Baseline policy for all updates: no automerge and request `@treetrum` as reviewer.
 - Exceptions:
   - All patch updates, including Docker and npm dependencies, are set to automerge after required status checks pass, with reviewer assignment skipped.
