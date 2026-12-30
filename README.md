@@ -19,6 +19,8 @@ Renovate loads `default.json` from this repository automatically.
 
 - npm dependencies are pinned by default.
 - Updates have a one-day minimum release age. Docker updates without release timestamps are allowed through instead of remaining pending indefinitely.
+- npm and Bun minor and patch updates are grouped into one PR per repo, raised early on Mondays (Sydney time). Security updates ignore the schedule.
+- PRs are only rebased when they conflict, so automerged updates may not have been tested against the latest `main`.
 - Baseline policy for all updates: no automerge and request `@treetrum` as reviewer.
 - Exceptions:
   - All patch updates, including Docker and npm dependencies, are set to automerge after required status checks pass, with reviewer assignment skipped.
